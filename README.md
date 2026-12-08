@@ -19,6 +19,18 @@ Für Windows und Linux. Die Linux-Ausgaben sind Vorschauversionen.
 - Mehrere SIP-Konten, Kontakte und Anrufliste.
 - Automatische Versionsprüfung und **signierte Updates nach deiner Bestätigung**.
 
+### YUKIO SensorDeck
+
+SensorDeck verbindet Systemüberwachung, Netzwerkübersicht und ein optionales VUKIO-Telefon in einer portablen Anwendung. Die Sensorerfassung ist integriert; ein separates Monitoringprogramm ist nicht zwingend erforderlich.
+
+- Verfügbare CPU-/GPU-Temperaturen, Auslastung und Taktraten sowie RAM und Netzwerkdurchsatz im Überblick.
+- Verlaufskurven sowie Minimum, Maximum und Durchschnitt der Messwerte.
+- Hinweise auf thermische Drosselung nur bei entsprechender Hardwaremeldung.
+- **Windows:** Gaming-Ansicht mit FPS, Framezeiten und optionalem Overlay.
+- **Windows:** Router-/DSL-Überwachung für unterstützte Geräte.
+
+Welche Messwerte verfügbar sind, hängt von Hardware, Treibern und Berechtigungen ab. Die Linux-Ausgabe bleibt eine Vorschau; FPS-Erfassung ist dort derzeit nicht verfügbar.
+
 Changelogs, Signaturen und passende Quellarchive findest du bei den Downloads.
 
 ## English
@@ -39,5 +51,17 @@ Available for Windows and Linux. Linux builds are previews.
 - **TLS and SRTP support**, depending on configuration and provider.
 - Multiple SIP accounts, contacts and call history.
 - Automatic version checks and **signed updates with your confirmation**.
+
+### YUKIO SensorDeck
+
+SensorDeck combines system monitoring, a network overview and an optional VUKIO softphone in one portable application. Sensor collection is built in; a separate monitoring application is not required.
+
+- Available CPU/GPU temperatures, load and clock speeds, plus RAM and network throughput.
+- History charts and minimum, maximum and average readings.
+- Thermal throttling indicators only when reported by the hardware.
+- **Windows:** gaming view with FPS, frame times and an optional overlay.
+- **Windows:** router/DSL monitoring for supported devices.
+
+Available readings depend on hardware, drivers and permissions. The Linux edition remains a preview; FPS capture is currently unavailable there.
 
 Changelogs, signatures and matching source archives are included with the downloads.
