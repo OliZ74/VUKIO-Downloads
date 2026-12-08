@@ -12,6 +12,8 @@
 | VUKIO | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/VUKIO-Windows-v0.28.3.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/VUKIO-Linux-v0.28.3.tar.gz) |
 | YUKIO SensorDeck | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/YUKIO-SensorDeck-Windows-v0.28.3.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/YUKIO-SensorDeck-Linux-v0.28.3.tar.gz) |
 
+**Android:** [Android-Vorschau 0.2.0-preview.1 (APK)](https://github.com/OliZ74/VUKIO-Downloads/releases/download/android-v0.2.0-preview.1/VUKIO-Android-v0.2.0-preview.1.apk). Experimentelle Telefonie-App; reale Geräte-/Audiotests stehen noch aus.
+
 ### Funktionen
 
 - SIP-Telefonie auf Basis von **PJSIP**.
@@ -39,6 +41,8 @@ Welche Messwerte verfügbar sind, hängt von Hardware, Treibern und Berechtigung
 <details>
 <summary>Quellcode für Entwickler</summary>
 
+[Android-Quellpakete 0.2.0-preview.1](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/android-v0.2.0-preview.1-sources).
+
 Die [vollständigen Quellpakete 0.28.3](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.3-sources) stehen separat bereit. Zum Benutzen der Programme brauchst du sie nicht. GitHubs automatisch erzeugte „Source code“-Archive enthalten nur dieses Download-Repository.
 
 </details>
@@ -54,6 +58,8 @@ Die [vollständigen Quellpakete 0.28.3](https://github.com/OliZ74/VUKIO-Download
 | --- | --- | --- |
 | VUKIO | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/VUKIO-Windows-v0.28.3.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/VUKIO-Linux-v0.28.3.tar.gz) |
 | YUKIO SensorDeck | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/YUKIO-SensorDeck-Windows-v0.28.3.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.3/YUKIO-SensorDeck-Linux-v0.28.3.tar.gz) |
+
+**Android:** [Android preview 0.2.0-preview.1 (APK)](https://github.com/OliZ74/VUKIO-Downloads/releases/download/android-v0.2.0-preview.1/VUKIO-Android-v0.2.0-preview.1.apk). Experimental phone app; physical-device/audio tests are still pending.
 
 ### Features
 
@@ -81,6 +87,8 @@ Available readings depend on hardware, drivers and permissions. The Linux editio
 
 <details>
 <summary>Source code for developers</summary>
+
+[Android source archives 0.2.0-preview.1](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/android-v0.2.0-preview.1-sources).
 
 The [complete source archives for 0.28.3](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.3-sources) are available separately. They are not needed to run the apps. GitHub’s automatically generated “Source code” archives contain this download repository only.
 
