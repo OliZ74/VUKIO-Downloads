@@ -5,14 +5,14 @@
 - **VUKIO:** portables SIP-Telefon.
 - **YUKIO SensorDeck:** Systemüberwachung mit integriertem Telefon.
 
-### Downloads – Version 0.28.8
+### Downloads – Version 0.28.9
 
 | Programm | Windows | Linux (Vorschau) |
 | --- | --- | --- |
-| VUKIO | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/VUKIO-Windows-v0.28.8.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/VUKIO-Linux-v0.28.8.tar.gz) |
-| YUKIO SensorDeck | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/YUKIO-SensorDeck-Windows-v0.28.8.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/YUKIO-SensorDeck-Linux-v0.28.8.tar.gz) |
+| VUKIO | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/VUKIO-Windows-v0.28.9.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/VUKIO-Linux-v0.28.9.tar.gz) |
+| YUKIO SensorDeck | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/YUKIO-SensorDeck-Windows-v0.28.9.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/YUKIO-SensorDeck-Linux-v0.28.9.tar.gz) |
 
-**Android:** [Android-Vorschau 0.2.0-preview.2 (APK)](https://github.com/OliZ74/VUKIO-Downloads/releases/download/android-v0.2.0-preview.2/VUKIO-Android-v0.2.0-preview.2.apk). Experimentelle Telefonie-App; reale Geräte-/Audiotests stehen noch aus.
+**Android:** [Android-Vorschau 0.2.0-preview.3 (APK)](https://github.com/OliZ74/VUKIO-Downloads/releases/download/android-v0.2.0-preview.3/VUKIO-Android-v0.2.0-preview.3.apk). Experimentelle Telefonie-App; reale Geräte-/Audiotests stehen noch aus.
 
 ### Funktionen
 
@@ -36,14 +36,14 @@ SensorDeck verbindet Systemüberwachung, Netzwerkübersicht und ein optionales V
 
 Welche Messwerte verfügbar sind, hängt von Hardware, Treibern und Berechtigungen ab. Die Linux-Ausgabe bleibt eine Vorschau; FPS-Erfassung ist dort derzeit nicht verfügbar.
 
-[Versionshinweise, Signaturen und Prüfsummen](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.8).
+[Versionshinweise, Signaturen und Prüfsummen](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.9).
 
 <details>
 <summary>Quellcode für Entwickler</summary>
 
-[Android-Quellpakete 0.2.0-preview.2](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/android-v0.2.0-preview.2-sources).
+[Android-Quellpakete 0.2.0-preview.3](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/android-v0.2.0-preview.3-sources).
 
-Die [vollständigen Quellpakete 0.28.8](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.8-sources) stehen separat bereit. Zum Benutzen der Programme brauchst du sie nicht. GitHubs automatisch erzeugte „Source code“-Archive enthalten nur dieses Download-Repository.
+Die [vollständigen Quellpakete 0.28.9](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.9-sources) stehen separat bereit. Zum Benutzen der Programme brauchst du sie nicht. GitHubs automatisch erzeugte „Source code“-Archive enthalten nur dieses Download-Repository.
 
 </details>
 
@@ -52,14 +52,14 @@ Die [vollständigen Quellpakete 0.28.8](https://github.com/OliZ74/VUKIO-Download
 - **VUKIO:** a portable SIP softphone.
 - **YUKIO SensorDeck:** system monitoring with an integrated softphone.
 
-### Downloads – version 0.28.8
+### Downloads – version 0.28.9
 
 | Program | Windows | Linux (preview) |
 | --- | --- | --- |
-| VUKIO | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/VUKIO-Windows-v0.28.8.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/VUKIO-Linux-v0.28.8.tar.gz) |
-| YUKIO SensorDeck | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/YUKIO-SensorDeck-Windows-v0.28.8.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.8/YUKIO-SensorDeck-Linux-v0.28.8.tar.gz) |
+| VUKIO | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/VUKIO-Windows-v0.28.9.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/VUKIO-Linux-v0.28.9.tar.gz) |
+| YUKIO SensorDeck | [Download ZIP](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/YUKIO-SensorDeck-Windows-v0.28.9.zip) | [Download TAR.GZ](https://github.com/OliZ74/VUKIO-Downloads/releases/download/v0.28.9/YUKIO-SensorDeck-Linux-v0.28.9.tar.gz) |
 
-**Android:** [Android preview 0.2.0-preview.2 (APK)](https://github.com/OliZ74/VUKIO-Downloads/releases/download/android-v0.2.0-preview.2/VUKIO-Android-v0.2.0-preview.2.apk). Experimental phone app; physical-device/audio tests are still pending.
+**Android:** [Android preview 0.2.0-preview.3 (APK)](https://github.com/OliZ74/VUKIO-Downloads/releases/download/android-v0.2.0-preview.3/VUKIO-Android-v0.2.0-preview.3.apk). Experimental phone app; physical-device/audio tests are still pending.
 
 ### Features
 
@@ -83,13 +83,13 @@ SensorDeck combines system monitoring, a network overview and an optional VUKIO 
 
 Available readings depend on hardware, drivers and permissions. The Linux edition remains a preview; FPS capture is currently unavailable there.
 
-[Release notes, signatures and checksums](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.8).
+[Release notes, signatures and checksums](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.9).
 
 <details>
 <summary>Source code for developers</summary>
 
-[Android source archives 0.2.0-preview.2](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/android-v0.2.0-preview.2-sources).
+[Android source archives 0.2.0-preview.3](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/android-v0.2.0-preview.3-sources).
 
-The [complete source archives for 0.28.8](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.8-sources) are available separately. They are not needed to run the apps. GitHub’s automatically generated “Source code” archives contain this download repository only.
+The [complete source archives for 0.28.9](https://github.com/OliZ74/VUKIO-Downloads/releases/tag/v0.28.9-sources) are available separately. They are not needed to run the apps. GitHub’s automatically generated “Source code” archives contain this download repository only.
 
 </details>
